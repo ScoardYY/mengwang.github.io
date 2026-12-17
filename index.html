@@ -167,6 +167,7 @@ layout: null
                 {% endif %}
               </h3>
               <div class="publication-authors">
+                {% assign equal_contribution_count = publication.equal_contribution_count | default: 2 %}
                 {% for author_id in publication.authors %}
                 {% assign author = site.data.authors[author_id] %}
                 <span class="author-block {% if author.is_me %}author-me{% endif %}">
@@ -175,7 +176,7 @@ layout: null
                   {% else %}
                   {{ author.first_name }} {{ author.middle_name }} {{ author.last_name }}
                   {% endif %}
-                  {% if publication.equal_contribution and forloop.index <= 2 %}<sup>†</sup>{% endif %}
+                  {% if publication.equal_contribution and forloop.index <= equal_contribution_count %}<sup>†</sup>{% endif %}
                   {% if forloop.last == false %},{% endif %}
                 </span>
                 {% endfor %}

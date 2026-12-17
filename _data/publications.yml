@@ -13,6 +13,7 @@
 - title: "Physics filtering favors the generalization of robot learning"
   image: npj.jpg
   equal_contribution: true
+  equal_contribution_count: 3
   authors:
     - jindoujia
     - shixuanhan
@@ -78,7 +79,7 @@
 - title: "Precise End-Effector Control for an Aerial Manipulator Under Composite Disturbances: Theory and Experiments"
   image: prec_NN.png
   image_mouseover: Precis_NN.mp4
-  equal_contribution: true
+  equal_contribution: false
   authors:
     - mengwang
     - shangkelyu
