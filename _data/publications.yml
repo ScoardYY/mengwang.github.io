@@ -1,3 +1,15 @@
+- title: "A Learning-Enhanced Control Scheme for Aerial Manipulator Under Composite Disturbances"
+  image: "control frameworkV2.jpg"
+  authors:
+    - mengwang
+    - jindoujia
+    - kexinguo
+    - xiangyu
+    - leiguo
+  venue: "Fundamental Research, accepted November 2026"
+  description: "This paper proposes a framework that combines learning-based approximation with observer-based compensation to address composite disturbances including unknown high-order nonlinear coupling effects and external wind disturbances."
+  video: "https://youtu.be/T_jHRlwg0e4"
+
 - title: "Physics filtering favors the generalization of robot learning"
   image: npj.jpg
   equal_contribution: true
